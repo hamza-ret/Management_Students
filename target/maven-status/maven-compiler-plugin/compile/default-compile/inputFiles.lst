@@ -1,0 +1,5 @@
+/workspaces/projet-etudiants/src/main/java/dao/StudentDAOImpl.java
+/workspaces/projet-etudiants/src/main/java/util/DBConnection.java
+/workspaces/projet-etudiants/src/main/java/dao/StudentDAO.java
+/workspaces/projet-etudiants/src/main/java/servlet/StudentServlet.java
+/workspaces/projet-etudiants/src/main/java/model/Student.java
